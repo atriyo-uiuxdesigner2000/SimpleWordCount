@@ -1,0 +1,6 @@
+{
+  "name": "FolioCount",
+  "description": "A 100% client-side, distraction-free word counter, script pacing timer, freelance rate calculator, and writing analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

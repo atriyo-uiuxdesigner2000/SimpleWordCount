@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>FolioCount — Pro Writer, Freelancer & Script Word Counter</title>
+    <meta
+      name="description"
+      content="100% private, client-side word counter for freelance writers, students, YouTubers, and editors. Instant word counts, script speaking times, billing estimates, and filler word analysis."
+    />
+    <meta property="og:title" content="FolioCount — Pro Writer, Freelancer & Script Word Counter" />
+    <meta
+      property="og:description"
+      content="Distraction-free editorial word counter with script pacing, freelance rate calculation, baseline snapshots, and local auto-save."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('foliocount_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F3F5F7] text-[#1F2933] dark:bg-[#14191F] dark:text-[#E6ECF2] antialiased selection:bg-[#E7F0F6] selection:text-[#1F2933] dark:selection:bg-[#233547] dark:selection:text-[#E6ECF2]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
